@@ -49,6 +49,9 @@ We own none of these devices yet. No spec until Juan picks one.
 - [#61](https://github.com/23blocks-OS/ai-kiosk/issues/61) Skylight calendar: family events through Google Calendar sync (official), invites and photos by email. S-M.
 - [#62](https://github.com/23blocks-OS/ai-kiosk/issues/62) Skylight private interface: chores, lists, meals (unofficial, can break). After #61.
 
+## Toy eyes (planning; Juan, 2026-11-23: "what can we do to have movement eyes for the toy")
+- [#66](https://github.com/23blocks-OS/ai-kiosk/issues/66) Mechanical eyes: servo eyeballs and eyelids, PCA9685, own 5 V supply. Next after the screen eyes (#65, done). L.
+
 ## Ideas (no issue yet)
 - **Shared kiosk shell.** `kiosk-shop` is a copy of `kiosk-intercambio` (about 540 lines of JS each). Extract the shared parts when a fourth page appears.
 - **Raft in Spanish.** Needs Spanish public-domain sources (for example Ready.gov and CDC publish Spanish versions). Add them to the shelf, then bring the language toggle back.
@@ -59,6 +62,7 @@ We own none of these devices yet. No spec until Juan picks one.
 - **Cloudflare Access** on `aureliano.twofourai.com`. Optional now that keys exist.
 
 ## Done
+- 2026-12-07 — [#64](https://github.com/23blocks-OS/ai-kiosk/issues/64) several boards in one toy: the main XIAO ESP32S3 Sense plus a XIAO ESP32-C5 helper over UART (D6/D7). [#65](https://github.com/23blocks-OS/ai-kiosk/issues/65) screen eyes: the C5 drives both GC9A01 round displays, about 4 frames a second; smooth expressions are tracked in ADP F013.
 - 2026-11-09 — [#35](https://github.com/23blocks-OS/ai-kiosk/issues/35) per-kiosk prompt and keys (PR #41); [#36](https://github.com/23blocks-OS/ai-kiosk/issues/36) Shop Operator (PR #44); [#37](https://github.com/23blocks-OS/ai-kiosk/issues/37) Raft (PR #45). Also #12, #13, #16 (PR #33), favicon (PR #34), answer language (PR #31).
 - 2026-11-08 — Repo-root leak closed (PR #1). Selector (PR #2). Team API with keys (PR #3). Backend live on Aurelium.
 - 2026-11-08 — `kiosk.ciaocorp.com` gets the app only (PR #4). Checked from outside: `/v1` is 404 there, even with a key.
